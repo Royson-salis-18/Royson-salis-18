@@ -1,54 +1,35 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=190&section=header&text=Royson%20Salis&fontSize=54&fontColor=ffffff&fontAlign=27&fontAlignY=40&desc=Web%20Developer%20%C2%B7%20React%20%C2%B7%20TypeScript&descAlign=33&descAlignY=62&descSize=18&animation=fadeIn" width="100%" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=190&section=header&text=Royson%20Salis&fontSize=54&fontColor=ffffff&fontAlign=27&fontAlignY=40&desc=Web%20Developer%20%C2%B7%20React%20%C2%B7%20TypeScript&descAlign=33&descAlignY=62&descSize=18&animation=fadeIn" width="100%" alt="Royson Salis - Web Developer" />
 
-<table>
-<tr>
-<td valign="top" width="58%">
+<img align="right" src="https://i.pinimg.com/originals/90/70/32/9070324cdfc07c68d60eed0c39e77573.gif" alt="Coding" width="330" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=36BCF7&width=420&lines=Hi+%F0%9F%91%8B+I'm+Royson;Crafting+digital+experiences;Building+with+React+%26+TypeScript;From+India+%F0%9F%87%AE%F0%9F%87%B3)](https://github.com/Royson-salis-18)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1200&color=36BCF7&width=560&lines=Web+developer+from+India;Building+with+React+%26+TypeScript;Always+learning%2C+always+shipping)](https://github.com/Royson-salis-18)
 
-🌱 Currently exploring **React.js** and **TypeScript**<br/>
-💻 Building web projects and learning something new every week<br/>
-👥 Open to collaborating on innovative web projects<br/>
-📫 Say hi: **roysonsalis2005@gmail.com**
+I build clean, responsive web applications and enjoy turning ideas into polished user experiences.
 
-<br/>
+- 🌱 Currently deepening my skills in **React.js** and **TypeScript**
+- 💻 Building web projects and learning something new every week
+- 👥 Open to collaborating on innovative web projects
+- 📫 Reach me at **roysonsalis2005@gmail.com**
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Royson-salis-18&label=Views&color=0e75b6&style=flat-square)
 ![Followers](https://img.shields.io/github/followers/Royson-salis-18?style=flat-square&logo=github&color=36BCF7)
 
-</td>
-<td valign="middle" align="right" width="42%">
-
-<img src="https://i.pinimg.com/originals/90/70/32/9070324cdfc07c68d60eed0c39e77573.gif" alt="Coding GIF" width="380" />
-<br/>
-<img src="https://media1.tenor.com/m/tLBmg_TafGEAAAAd/jujutsu-kaisen-sukuna.gif" alt="Sukuna GIF" width="380" height="214" />
-
-</td>
-</tr>
-</table>
-
----
+<br clear="right" />
 
 ### 🛠 Tech Stack
 
-<img src="https://skillicons.dev/icons?i=js,ts,react,html,css,python,cs,flutter,nodejs,git,github,vscode&perline=12" alt="tech stack" />
+**Languages**<br/>
+<img src="https://skillicons.dev/icons?i=js,ts,python,cs&perline=8" alt="Languages" />
 
----
+**Frontend & Frameworks**<br/>
+<img src="https://skillicons.dev/icons?i=react,nodejs,flutter,html,css&perline=8" alt="Frontend and frameworks" />
 
-### 📊 GitHub Stats
+**Tools**<br/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode&perline=8" alt="Tools" />
 
-<table>
-<tr>
-<td valign="top" width="55%">
-<img src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats" width="100%" />
-</td>
-<td valign="top" width="45%">
-<img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most used languages" width="100%" />
-</td>
-</tr>
-</table>
+### 📊 GitHub Activity
 
-<img src="https://streak-stats.demolab.com/?user=Royson-salis-18&theme=tokyonight&hide_border=true&background=0D1117" alt="Streak stats" height="170" />
+<img src="https://streak-stats.demolab.com/?user=Royson-salis-18&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub streak stats" height="170" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Royson-salis-18/Royson-salis-18/output/github-snake-dark.svg" />
@@ -56,7 +37,11 @@
   <img alt="Contribution snake" src="https://raw.githubusercontent.com/Royson-salis-18/Royson-salis-18/output/github-snake-dark.svg" width="100%" />
 </picture>
 
----
+### 🎌 Off the Clock
+
+Anime fan, Jujutsu Kaisen especially. Yes, Sukuna is my guy.
+
+<img src="https://media1.tenor.com/m/tLBmg_TafGEAAAAd/jujutsu-kaisen-sukuna.gif" alt="Sukuna" width="300" />
 
 ### 🌐 Let's Connect
 
