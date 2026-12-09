@@ -20,6 +20,8 @@
 <td valign="middle" align="right" width="42%">
 
 <img src="https://i.pinimg.com/originals/90/70/32/9070324cdfc07c68d60eed0c39e77573.gif" alt="Coding GIF" width="380" />
+<br/>
+<img src="https://media1.tenor.com/m/tLBmg_TafGEAAAAd/jujutsu-kaisen-sukuna.gif" alt="Sukuna GIF" width="380" height="214" />
 
 </td>
 </tr>
