@@ -1,68 +1,63 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Royson%20Salis&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Web%20Developer%20%7C%20React%20%7C%20TypeScript&descAlignY=60&descSize=18" width="100%" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=190&section=header&text=Royson%20Salis&fontSize=54&fontColor=ffffff&fontAlign=27&fontAlignY=40&desc=Web%20Developer%20%C2%B7%20React%20%C2%B7%20TypeScript&descAlign=33&descAlignY=62&descSize=18&animation=fadeIn" width="100%" alt="header" />
 
-<div align="center">
+<table>
+<tr>
+<td valign="top" width="58%">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+Royson+Salis;Web+Developer+from+India+%F0%9F%87%AE%F0%9F%87%B3;Building+with+React+%26+TypeScript;Open+to+collaborate+on+cool+projects)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=36BCF7&width=420&lines=Hi+%F0%9F%91%8B+I'm+Royson;Crafting+digital+experiences;Building+with+React+%26+TypeScript;From+India+%F0%9F%87%AE%F0%9F%87%B3)](https://github.com/Royson-salis-18)
 
-![Profile Views](https://komarev.com/ghpvc/?username=Royson-salis-18&label=Profile%20Views&color=0e75b6&style=flat)
-[![Followers](https://img.shields.io/github/followers/Royson-salis-18?style=flat&logo=github&label=Followers)](https://github.com/Royson-salis-18?tab=followers)
+🌱 Currently exploring **React.js** and **TypeScript**<br/>
+💻 Building web projects and learning something new every week<br/>
+👥 Open to collaborating on innovative web projects<br/>
+📫 Say hi: **roysonsalis2005@gmail.com**
 
-</div>
+<br/>
 
----
+![Profile Views](https://komarev.com/ghpvc/?username=Royson-salis-18&label=Views&color=0e75b6&style=flat-square)
+![Followers](https://img.shields.io/github/followers/Royson-salis-18?style=flat-square&logo=github&color=36BCF7)
 
-## 👨‍💻 About Me
+</td>
+<td valign="middle" align="right" width="42%">
 
-<div align="center">
-  <img align="right" src="https://i.pinimg.com/originals/90/70/32/9070324cdfc07c68d60eed0c39e77573.gif" alt="Coding GIF" width="450" height="270" style="border-radius: 30px; margin-left: 50px; padding-left: 20px;" />
-</div>
+<img src="https://media1.tenor.com/m/tLBmg_TafGEAAAAd/jujutsu-kaisen-sukuna.gif" alt="Profile GIF" width="380" />
 
-- 🌱 Currently exploring **React.js** and **TypeScript**
-- 💻 Building web projects and learning new technologies every day
-- 👥 Open to collaborating on innovative web development projects
-- 📫 Reach me at **roysonsalis2005@gmail.com**
-
----
-
-## 🛠 Tech Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=js,ts,react,html,css,python,cs,flutter,nodejs,git,github,vscode&perline=6" alt="tech stack" />
-
-</div>
+</td>
+</tr>
+</table>
 
 ---
 
-## 📈 GitHub Stats
+### 🛠 Tech Stack
 
-<div align="center">
-
-<img src="https://streak-stats.demolab.com/?user=Royson-salis-18&theme=radical&hide_border=true" alt="Streak stats" />
-
-<br/><br/>
-
-![Public Repos](https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/Royson-salis-18&query=$.public_repos&label=Public%20Repos&style=for-the-badge&color=0e75b6&logo=github)
-![Followers](https://img.shields.io/github/followers/Royson-salis-18?style=for-the-badge&logo=github&color=36BCF7)
-
-</div>
+<img src="https://skillicons.dev/icons?i=js,ts,react,html,css,python,cs,flutter,nodejs,git,github,vscode&perline=12" alt="tech stack" />
 
 ---
 
-## 🌐 Let's Connect
+### 📊 GitHub Stats
 
-<div align="center">
+<table>
+<tr>
+<td valign="top" width="55%">
+<img src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats" width="100%" />
+</td>
+<td valign="top" width="45%">
+<img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most used languages" width="100%" />
+</td>
+</tr>
+</table>
 
-<a href="https://www.linkedin.com/in/royson-salis-3ab32628a/" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="https://www.instagram.com/royson._/" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-</a>
-<a href="mailto:roysonsalis2005@gmail.com?subject=Hello%20Royson&body=Hi%20there," target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-</a>
+<img src="https://streak-stats.demolab.com/?user=Royson-salis-18&theme=tokyonight&hide_border=true&background=0D1117" alt="Streak stats" height="170" />
 
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Royson-salis-18/Royson-salis-18/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Royson-salis-18/Royson-salis-18/output/github-snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/Royson-salis-18/Royson-salis-18/output/github-snake-dark.svg" width="100%" />
+</picture>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%" alt="footer" />
+---
+
+### 🌐 Let's Connect
+
+<a href="https://www.linkedin.com/in/royson-salis-3ab32628a/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.instagram.com/royson._/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<a href="mailto:roysonsalis2005@gmail.com?subject=Hello%20Royson&body=Hi%20there," target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
