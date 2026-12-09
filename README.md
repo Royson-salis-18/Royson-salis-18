@@ -13,6 +13,10 @@
 
 ## 👨‍💻 About Me
 
+<div align="center">
+  <img align="right" src="https://i.pinimg.com/originals/90/70/32/9070324cdfc07c68d60eed0c39e77573.gif" alt="Coding GIF" width="450" height="270" style="border-radius: 30px; margin-left: 50px; padding-left: 20px;" />
+</div>
+
 - 🌱 Currently exploring **React.js** and **TypeScript**
 - 💻 Building web projects and learning new technologies every day
 - 👥 Open to collaborating on innovative web development projects
@@ -34,26 +38,12 @@
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Royson-salis-18&show_icons=true&theme=radical&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Royson-salis-18&layout=compact&theme=radical&hide_border=true&langs_count=8" alt="Top languages" />
-
-<br/>
-
 <img src="https://streak-stats.demolab.com/?user=Royson-salis-18&theme=radical&hide_border=true" alt="Streak stats" />
 
-<br/>
+<br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Royson-salis-18&theme=react-dark&hide_border=true&area=true" alt="Activity graph" width="100%" />
-
-</div>
-
----
-
-## 🏆 Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=Royson-salis-18&theme=radical&no-frame=true&row=1&column=7" alt="Trophies" />
+![Public Repos](https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/Royson-salis-18&query=$.public_repos&label=Public%20Repos&style=for-the-badge&color=0e75b6&logo=github)
+![Followers](https://img.shields.io/github/followers/Royson-salis-18?style=for-the-badge&logo=github&color=36BCF7)
 
 </div>
 
